@@ -1,0 +1,2 @@
+# Kampala Mart v13.0 - Python standard library only.
+# No database driver. No database to configure. Storage is Render disk (data.json) + memory.
